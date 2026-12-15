@@ -34,7 +34,11 @@ export interface Checkpoint {
 // The quest's own address, and the single source of truth for it. lib/ckb.ts verifies
 // against this value and the in-app send builds its output to it, so the two can never
 // drift apart.
-export const QUEST_ADDRESS = "ckt1qzda0cr08m85hc8jlnfp3elzk7jkwdf7yw5q4ek";
+// It is the Pudge testnet faucet's address, so the 100 CKB a player sends goes back to
+// the faucet for the next beginner. The previous value was truncated and was not a valid
+// address, so no player could complete checkpoint 2.
+export const QUEST_ADDRESS =
+  "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqflz4emgssc6nqj4yv3nfv2sca7g9dzhscgmg28x";
 
 // Checkpoint 2 sends exactly this much to the quest address.
 export const TRANSFER_CKB = 100;
