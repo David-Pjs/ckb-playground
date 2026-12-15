@@ -157,4 +157,4 @@ Before you sign any CKB transaction, ask one question: **where is my change?**
 
 ---
 
-By David Uhumagho, who built [CKB Quest](https://ckb-quest.vercel.app). Drafted with AI from my CKB Quest work, then tested and edited by me.
+By David Uhumagho, who built [CKB Quest](https://ckb-quest.vercel.app).
